@@ -1,0 +1,114 @@
+[
+  {
+    "name": "Thunderblast RAS",
+    "quantity": "500 ml",
+    "price": 2248,
+    "image": "img/products/item-01.jpg",
+    "category": "Wellness Care"
+  },
+  {
+    "name": "Orthodoc",
+    "quantity": "1000 ml",
+    "price": 2250,
+    "image": "img/products/item-02.jpg",
+    "category": "Wellness Care"
+  },
+  {
+    "name": "JC Oil",
+    "quantity": "50 ml",
+    "price": 385,
+    "image": "img/products/item-03.jpg",
+    "category": "Wellness Care"
+  },
+  {
+    "name": "Diaboboc",
+    "quantity": "1000 ml",
+    "price": 1460,
+    "image": "img/products/item-04.jpg",
+    "category": "Wellness Care"
+  },
+  {
+    "name": "Gynedoc",
+    "quantity": "500 ml",
+    "price": 1442,
+    "image": "img/products/item-05.jpg",
+    "category": "Wellness Care"
+  },
+  {
+    "name": "Noni-Juice",
+    "quantity": "500 ml",
+    "price": 1149,
+    "image": "img/products/item-06.jpg",
+    "category": "Juices & Drinks"
+  },
+  {
+    "name": "Immunodoc",
+    "quantity": "1000 ml",
+    "price": 2073,
+    "image": "img/products/item-07.jpg",
+    "category": "Wellness Care"
+  },
+  {
+    "name": "Livodoc",
+    "quantity": "500 ml",
+    "price": 1494,
+    "image": "img/products/item-08.jpg",
+    "category": "Wellness Care"
+  },
+  {
+    "name": "Chlorodoc",
+    "quantity": "1000 ml",
+    "price": 2421,
+    "image": "img/products/item-09.jpg",
+    "category": "Wellness Care"
+  },
+  {
+    "name": "Thyodoc",
+    "quantity": "1000 ml",
+    "price": 2435,
+    "image": "img/products/item-10.jpg",
+    "category": "Wellness Care"
+  },
+  {
+    "name": "Braindoc",
+    "quantity": "500 ml",
+    "price": 1330,
+    "image": "img/products/item-11.jpg",
+    "category": "Wellness Care"
+  },
+  {
+    "name": "Stondoc",
+    "quantity": "1000 ml",
+    "price": 2507,
+    "image": "img/products/item-12.jpg",
+    "category": "Wellness Care"
+  },
+  {
+    "name": "Cardiodoc",
+    "quantity": "1000 ml",
+    "price": 2253,
+    "image": "img/products/item-13.jpg",
+    "category": "Wellness Care"
+  },
+  {
+    "name": "Pilodoc",
+    "quantity": "1000 ml",
+    "price": 2403,
+    "image": "img/products/item-14.jpg",
+    "category": "Wellness Care"
+  },
+  {
+    "name": "Obeodoc",
+    "quantity": "1000 ml",
+    "price": 2541,
+    "image": "img/products/item-15.jpg",
+    "category": "Wellness Care"
+  },
+  {
+    "name": "Shiitake Shake (Rabdi Falooda)",
+    "quantity": "225 ml",
+    "price": 678,
+    "image": "img/products/item-16.jpg",
+    "category": "Juices & Drinks"
+  }
+]
